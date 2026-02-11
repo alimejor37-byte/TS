@@ -1,0 +1,9 @@
+{
+  "name": "TalibSpace Premium",
+  "description": "The ultimate futuristic student community for CMC. Connect, Learn, and Level up.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
